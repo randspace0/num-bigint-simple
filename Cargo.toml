@@ -1,7 +1,7 @@
 [package]
 name = "num-bigint-simple"
 version = "0.1.0"
-authors = ["randspace0 <randspace0@proton.me>"]
+authors = ["randspace0 <randspace@proton.me>"]
 edition = "2018"
 license = "MIT"
 repository = "https://github.com/randspace0/num-bigint-simple"
